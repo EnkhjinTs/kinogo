@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "950770735095",
+    "project_id": "kinogo-movie-2026",
+    "storage_bucket": "kinogo-movie-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:950770735095:android:359d3dc3f31005c88a00f2",
+        "android_client_info": {
+          "package_name": "com.example.kinogo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqWHtZgL09Q-x1wDvyyRpYnFCeqUViRlo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
